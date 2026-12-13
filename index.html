@@ -227,7 +227,7 @@ function closeCart(){document.getElementById("drawer").classList.remove("open");
 function orderWhatsApp(){if(!Object.keys(cart).length){alert("Pehle cart me saman dalein.");return;}
  let msg="Namaste Loot Hub, mujhe ye order karna hai:%0A";let t=0;
  for(const id in cart){const p=products.find(x=>x.id==+id);msg+=`%0A- ${p.name} x ${cart[id]} = ₹${p.price*cart[id]}`;t+=p.price*cart[id];}
- msg+=`%0A%0AKul: ₹${t}%0A Naam:%0A Pata:%0A Payment: COD`;
+ msg+=`%0A%0AKul: ₹${t}%0A%0AOrder pakka karne ke liye ye bhar kar bhejein:%0A1. Naam:%0A2. Mobile number:%0A3. Poora pata (ghar number, gali, area):%0A4. Shahar:%0A5. Rajya:%0A6. PIN code:%0A7. Paas ki pehchan (landmark):%0A8. Rang / Size:%0A9. Payment: COD`;
  window.open("https://wa.me/"+WA_NUMBER+"?text="+msg,"_blank");}
 render();updateCart();
 </script>
